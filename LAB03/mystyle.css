@@ -1,0 +1,12 @@
+body {
+    background-color: rgb(216, 180, 222);
+}
+h1{
+    color: rgb(222, 218, 218);
+    text-align: center;
+    background-color: rgb(178, 122, 162);
+}
+p{
+    font-family: Verdana;
+    font-size: 14px;
+}
